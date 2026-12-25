@@ -5,23 +5,23 @@ class Kff < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.3.0/kff-aarch64-apple-darwin.tar.gz"
-      sha256 "bdbcadc28101100eeea0298638c54decfb31949118720bca0a49643400227461"
+      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.4.0/kff-aarch64-apple-darwin.tar.gz"
+      sha256 "a14854e4192fd4e4af3b399926f538bb68a0cae48896c625a3624d55d6dc5ab1"
     end
     on_intel do
-      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.3.0/kff-x86_64-apple-darwin.tar.gz"
-      sha256 "c2ca337aca091baf95f9650146618dd3ca09dbd7f400e08abe72f54c4f1575ab"
+      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.4.0/kff-x86_64-apple-darwin.tar.gz"
+      sha256 "2e6c7cd4441c38f817afffd4e86b7a29c49b82baf95388b1426456bd735831c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.3.0/kff-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0664c18483910d9b3015c7e78cdc2c3727eb0aa41846b9deb48582c919d9169c"
+      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.4.0/kff-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1b5980b3aceb79746fcc79a1b575fe43c42700cdf9729d0e88b8e57091df2dea"
     end
     on_intel do
-      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.3.0/kff-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cddb8946c409574ce52ca3d970f06b746b57a40b10cd1628572cca2da2ac04cd"
+      url "https://github.com/Shadester/kungfuflash-rs/releases/download/v0.4.0/kff-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3243df5f877aafa9346fc0bec664a0c10df7959e2978f246704eec3ea71e19f9"
     end
   end
 
